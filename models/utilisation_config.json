@@ -1,0 +1,89 @@
+{
+  "thresholds": {
+    "overloaded": 80,
+    "optimal_min": 40,
+    "underutilised": 40
+  },
+  "instrument_stats": [
+    {
+      "instrument_id": "INST_01",
+      "avg_utilisation": 58.9,
+      "max_utilisation": 100.0,
+      "min_utilisation": 10.4,
+      "total_runs": 124,
+      "status": "OPTIMAL",
+      "instrument_type": "DNBSEQ-G400",
+      "instrument_capacity": 96
+    },
+    {
+      "instrument_id": "INST_02",
+      "avg_utilisation": 58.6,
+      "max_utilisation": 100.0,
+      "min_utilisation": 9.4,
+      "total_runs": 147,
+      "status": "OPTIMAL",
+      "instrument_type": "DNBSEQ-G400",
+      "instrument_capacity": 96
+    },
+    {
+      "instrument_id": "INST_03",
+      "avg_utilisation": 57.4,
+      "max_utilisation": 100.0,
+      "min_utilisation": 10.9,
+      "total_runs": 108,
+      "status": "OPTIMAL",
+      "instrument_type": "DNBSEQ-T7",
+      "instrument_capacity": 192
+    },
+    {
+      "instrument_id": "INST_04",
+      "avg_utilisation": 56.6,
+      "max_utilisation": 100.0,
+      "min_utilisation": 12.5,
+      "total_runs": 114,
+      "status": "OPTIMAL",
+      "instrument_type": "DNBSEQ-T7",
+      "instrument_capacity": 192
+    },
+    {
+      "instrument_id": "INST_05",
+      "avg_utilisation": 58.0,
+      "max_utilisation": 100.0,
+      "min_utilisation": 9.4,
+      "total_runs": 135,
+      "status": "OPTIMAL",
+      "instrument_type": "MGISEQ-2000",
+      "instrument_capacity": 64
+    },
+    {
+      "instrument_id": "INST_06",
+      "avg_utilisation": 62.9,
+      "max_utilisation": 100.0,
+      "min_utilisation": 12.5,
+      "total_runs": 110,
+      "status": "OPTIMAL",
+      "instrument_type": "MGISEQ-2000",
+      "instrument_capacity": 64
+    },
+    {
+      "instrument_id": "INST_07",
+      "avg_utilisation": 66.3,
+      "max_utilisation": 100.0,
+      "min_utilisation": 12.5,
+      "total_runs": 145,
+      "status": "OPTIMAL",
+      "instrument_type": "DNBSEQ-E25",
+      "instrument_capacity": 48
+    },
+    {
+      "instrument_id": "INST_08",
+      "avg_utilisation": 62.2,
+      "max_utilisation": 100.0,
+      "min_utilisation": 10.4,
+      "total_runs": 117,
+      "status": "OPTIMAL",
+      "instrument_type": "DNBSEQ-E25",
+      "instrument_capacity": 48
+    }
+  ]
+}

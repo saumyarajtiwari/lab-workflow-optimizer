@@ -1,0 +1,25 @@
+version: "3.8"
+
+services:
+
+  api:
+    build: .
+    container_name: lab-workflow-api
+    ports:
+      - "8002:8002"
+    command: uvicorn api.app:app --host 0.0.0.0 --port 8002
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+
+  dashboard:
+    build: .
+    container_name: lab-workflow-dashboard
+    ports:
+      - "8503:8503"
+    command: streamlit run dashboard/app.py --server.port 8503 --server.address 0.0.0.0
+    depends_on:
+      - api
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
